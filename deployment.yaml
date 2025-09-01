@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: timeapp
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: timeapp
+  template:
+    metadata:
+      labels:
+        app: timeapp
+    spec:
+      containers:
+      - name: timeapp
+        image: <dockerhub-username>/timeapp:1.0
+        ports:
+        - containerPort: 8080

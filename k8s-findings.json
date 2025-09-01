@@ -1,0 +1,16 @@
+{
+  "scanTool": "Kubescape",
+  "cluster": "local-kind",
+  "findings": [
+    {
+      "control": "CIS-1.1.1",
+      "status": "fail",
+      "severity": "critical"
+    },
+    {
+      "control": "CIS-1.2.1",
+      "status": "warn",
+      "severity": "medium"
+    }
+  ]
+}

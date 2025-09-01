@@ -1,0 +1,1 @@
+Wireframe: Image details page with vulnerabilities table and remediation hints.
